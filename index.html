@@ -1,15 +1,20 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Md Jisanur Rahman - Computer Science Student and Future Tech Professional">
+    <meta name="description" content="Md Jisanur Rahman - Computer Science and Engineering Student Portfolio">
+    <meta name="theme-color" content="#101a2e">
+
     <title>Md Jisanur Rahman | Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
 <!-- NAVBAR -->
@@ -17,12 +22,15 @@
     <nav class="navbar container">
         <a href="#home" class="logo">JISAN<span>.</span></a>
 
-        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="navLinks">
             ☰
         </button>
 
         <ul class="nav-links" id="navLinks">
-            <li><a href="#home">Home</a></li>
+            <li><a href="#home" class="active">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#education">Education</a></li>
             <li><a href="#skills">Skills</a></li>
@@ -32,6 +40,7 @@
         </ul>
     </nav>
 </header>
+
 
 <!-- HERO -->
 <section class="hero section" id="home">
@@ -51,32 +60,55 @@
             </p>
 
             <div class="hero-buttons">
-                <a href="#projects" class="btn btn-primary">Explore Projects</a>
-                <a href="#contact" class="btn btn-outline">Contact Me</a>
+                <a href="#projects" class="btn btn-primary">
+                    Explore Projects
+                </a>
+
+                <a href="#contact" class="btn btn-outline">
+                    Contact Me
+                </a>
             </div>
 
             <div class="social-links">
-                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
-                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://github.com/mdjisanurrahman"
+                   target="_blank" rel="noopener noreferrer">
+                    GitHub ↗
+                </a>
+
+                <a href="https://www.linkedin.com/in/akash-jisan-47a576252/"
+                   target="_blank" rel="noopener noreferrer">
+                    LinkedIn ↗
+                </a>
             </div>
         </div>
 
+
         <div class="hero-image">
             <div class="image-frame">
-                <img src="assets/profile.jpg"
-                     alt="Md Jisanur Rahman"
-                     onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
-                <div class="photo-placeholder">JISAN</div>
+
+                <img
+                    src="assets/profile.jpg"
+                    alt="Md Jisanur Rahman"
+                    onerror="this.hidden=true; this.nextElementSibling.hidden=false;"
+                >
+
+                <div class="photo-placeholder" hidden>
+                    JISAN
+                </div>
+
             </div>
+
             <div class="image-decoration"></div>
         </div>
 
     </div>
 </section>
 
+
 <!-- ABOUT -->
 <section class="section" id="about">
     <div class="container">
+
         <div class="section-heading">
             <span>WHO I AM</span>
             <h2>About Me</h2>
@@ -84,9 +116,9 @@
 
         <div class="about-card">
             <p>
-                Hello! I am Md Jisanur Rahman, a Computer Science and
-                Engineering student at Bangladesh University of
-                Business and Technology (BUBT).
+                Hello! I am Md Jisanur Rahman, a Computer Science
+                and Engineering student at Bangladesh University
+                of Business and Technology (BUBT).
             </p>
 
             <p>
@@ -95,56 +127,87 @@
             </p>
 
             <p>
-                My goal is to develop my technical knowledge and
-                build useful real-world software projects.
+                My goal is to improve my technical knowledge,
+                develop practical skills and build useful
+                real-world software projects.
             </p>
         </div>
+
     </div>
 </section>
+
 
 <!-- EDUCATION -->
 <section class="section light-section" id="education">
     <div class="container">
+
         <div class="section-heading">
             <span>MY ACADEMIC BACKGROUND</span>
-            <h2>Education</h2>
+            <h2>Education & Results</h2>
         </div>
 
         <div class="education-grid">
+
             <div class="info-card">
                 <span class="card-number">01</span>
+
                 <h3>Bachelor of Science</h3>
                 <h4>Computer Science & Engineering</h4>
-                <p>Bangladesh University of Business and Technology (BUBT)</p>
+
+                <p>
+                    Bangladesh University of Business and
+                    Technology (BUBT)
+                </p>
+
                 <span class="tag">Currently Studying</span>
             </div>
 
+
             <div class="info-card">
                 <span class="card-number">02</span>
+
                 <h3>Higher Secondary Certificate</h3>
                 <h4>Science</h4>
+
                 <p>Pabna Government College</p>
+
+                <div class="result">
+                    <span>GPA</span>
+                    <strong>4.42 / 5.00</strong>
+                </div>
             </div>
+
 
             <div class="info-card">
                 <span class="card-number">03</span>
+
                 <h3>Secondary School Certificate</h3>
                 <h4>Science</h4>
+
                 <p>Miapur Haji Jasumuddin School & College</p>
+
+                <div class="result">
+                    <span>GPA</span>
+                    <strong>4.89 / 5.00</strong>
+                </div>
             </div>
+
         </div>
     </div>
 </section>
 
+
 <!-- SKILLS -->
 <section class="section" id="skills">
     <div class="container">
+
         <div class="section-heading">
             <span>WHAT I CAN DO</span>
             <h2>My Skills</h2>
         </div>
 
         <div class="skills-grid">
+
             <div class="skill-card">
                 <div class="skill-icon">&lt;/&gt;</div>
                 <h3>HTML</h3>
@@ -178,15 +241,18 @@
             <div class="skill-card">
                 <div class="skill-icon">DB</div>
                 <h3>Database</h3>
-                <p>Learning Database Concepts</p>
+                <p>Database Concepts</p>
             </div>
+
         </div>
     </div>
 </section>
 
+
 <!-- PROJECTS -->
 <section class="section light-section" id="projects">
     <div class="container">
+
         <div class="section-heading">
             <span>MY RECENT WORK</span>
             <h2>Featured Projects</h2>
@@ -196,50 +262,58 @@
 
             <div class="project-card">
                 <div class="project-top">01</div>
+
                 <div class="project-body">
                     <h3>Connect X</h3>
+
                     <p>
                         An academic project focused on building
                         a useful digital platform.
                     </p>
+
                     <div class="project-tags">
                         <span>Academic</span>
                         <span>Software</span>
                     </div>
-                    <a href="#" class="project-link">Project Details →</a>
                 </div>
             </div>
 
+
             <div class="project-card">
                 <div class="project-top">02</div>
+
                 <div class="project-body">
                     <h3>BUBT CSE Portal</h3>
+
                     <p>
                         A student portal concept for notices,
                         assignments and class notes.
                     </p>
+
                     <div class="project-tags">
                         <span>PHP</span>
                         <span>MySQL</span>
                     </div>
-                    <a href="#" class="project-link">Project Details →</a>
                 </div>
             </div>
 
+
             <div class="project-card">
                 <div class="project-top">03</div>
+
                 <div class="project-body">
                     <h3>NEXORA TECH</h3>
+
                     <p>
                         A modern electronics e-commerce website
                         concept with a premium interface.
                     </p>
+
                     <div class="project-tags">
                         <span>HTML</span>
                         <span>CSS</span>
                         <span>JavaScript</span>
                     </div>
-                    <a href="#" class="project-link">Project Details →</a>
                 </div>
             </div>
 
@@ -247,72 +321,117 @@
     </div>
 </section>
 
+
 <!-- CV -->
 <section class="section" id="cv">
     <div class="container">
+
         <div class="cv-card">
             <span>MY PROFESSIONAL PROFILE</span>
-            <h2>Interested in Knowing More?</h2>
+
+            <h2>Education, Results & Skills</h2>
+
             <p>
-                Download my CV to learn more about my education,
-                skills and projects.
+                My academic background includes SSC GPA 4.89/5.00
+                and HSC GPA 4.42/5.00. I am currently studying
+                Computer Science & Engineering at BUBT.
             </p>
-            <a href="assets/cv.pdf" class="btn btn-primary" download>
+
+            <div class="cv-result">
+                <div>
+                    <span>SSC GPA</span>
+                    <strong>4.89 / 5.00</strong>
+                </div>
+
+                <div>
+                    <span>HSC GPA</span>
+                    <strong>4.42 / 5.00</strong>
+                </div>
+            </div>
+
+            <a href="assets/cv.pdf"
+               class="btn btn-primary"
+               download>
                 Download My CV ↓
             </a>
         </div>
+
     </div>
 </section>
+
 
 <!-- CONTACT -->
 <section class="section light-section" id="contact">
     <div class="container">
+
         <div class="section-heading">
             <span>GET IN TOUCH</span>
             <h2>Contact Me</h2>
         </div>
 
         <div class="contact-card">
+
             <div class="contact-item">
                 <span>Email</span>
-                <a href="mailto:your-email@example.com">
-                    your-email@example.com
+
+                <a href="mailto:jisankhan3057@gmail.com">
+                    jisankhan3057@gmail.com
                 </a>
             </div>
+
 
             <div class="contact-item">
                 <span>Location</span>
-                <p>Bangladesh</p>
+                <p>Mirpur, Dhaka, Bangladesh</p>
             </div>
+
 
             <div class="contact-item">
                 <span>GitHub</span>
-                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
-                    Visit My GitHub
+
+                <a href="https://github.com/mdjisanurrahman"
+                   target="_blank" rel="noopener noreferrer">
+                    github.com/mdjisanurrahman ↗
                 </a>
             </div>
 
+
             <div class="contact-item">
                 <span>LinkedIn</span>
-                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
-                    Visit My LinkedIn
+
+                <a href="https://www.linkedin.com/in/akash-jisan-47a576252/"
+                   target="_blank" rel="noopener noreferrer">
+                    Visit My LinkedIn ↗
                 </a>
             </div>
+
         </div>
     </div>
 </section>
 
+
 <!-- FOOTER -->
 <footer class="footer">
     <div class="container">
+
         <h2>JISAN<span>.</span></h2>
+
         <p>Designed & Developed by Md Jisanur Rahman</p>
-        <p>© <span id="year"></span> All Rights Reserved.</p>
+
+        <p>
+            © <span id="year"></span> All Rights Reserved.
+        </p>
+
     </div>
 </footer>
 
-<button id="backToTop" aria-label="Back to top">↑</button>
+
+<button id="backToTop" aria-label="Back to top">
+    ↑
+</button>
+
 
 <script src="script.js"></script>
+
 </body>
 </html>
