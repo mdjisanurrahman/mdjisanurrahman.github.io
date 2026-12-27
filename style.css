@@ -1,18 +1,21 @@
 ```css
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
-:root {
-  --bg: #080e1c;
-  --bg-light: #101a2d;
-  --card: #121e33;
-  --gold: #d9ad55;
-  --gold-light: #f4d58b;
-  --white: #f5f7fb;
-  --text: #b7c1d1;
-  --border: rgba(217, 173, 85, 0.2);
-}
+/* ==================================
+   JISANUR RAHMAN PORTFOLIO
+   WHITE + NAVY + BLUE THEME
+================================== */
 
-/* GLOBAL */
+:root {
+  --bg: #FFFFFF;
+  --light: #EAF0F8;
+  --navy: #142B4A;
+  --blue: #2563EB;
+  --dark: #172033;
+  --text: #475569;
+  --border: #DCE5F0;
+  --white: #FFFFFF;
+}
 
 * {
   margin: 0;
@@ -22,35 +25,30 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 100px;
+  scroll-padding-top: 90px;
 }
 
 body {
   font-family: 'Inter', sans-serif;
-  background: var(--bg);
-  color: var(--white);
+  background: var(--bg) !important;
+  color: var(--dark);
   line-height: 1.7;
   overflow-x: hidden;
 }
 
 a {
-  color: var(--gold-light);
+  color: var(--blue);
   text-decoration: none;
-  transition: 0.3s ease;
+  transition: 0.3s;
 }
 
 a:hover {
-  color: var(--white);
+  color: var(--navy);
 }
 
-h1, h2, h3 {
-  color: var(--white);
+h1, h2, h3, h4 {
+  color: var(--navy);
   line-height: 1.3;
-}
-
-h2 {
-  font-size: 2.3rem;
-  margin-bottom: 30px;
 }
 
 p {
@@ -58,22 +56,20 @@ p {
 }
 
 .eyebrow {
-  color: var(--gold);
+  color: var(--blue);
   font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 3px;
   margin-bottom: 15px;
 }
 
-/* =====================================
-   NAVIGATION
-===================================== */
+/* NAVIGATION */
 
 .header {
   position: sticky;
   top: 0;
   z-index: 1000;
-  background: rgba(8, 14, 28, 0.95);
+  background: rgba(255,255,255,0.96);
   border-bottom: 1px solid var(--border);
   backdrop-filter: blur(15px);
 }
@@ -88,14 +84,13 @@ p {
 }
 
 .logo {
+  color: var(--navy);
   font-size: 1.8rem;
   font-weight: 800;
-  color: var(--white);
-  letter-spacing: 1px;
 }
 
 .logo span {
-  color: var(--gold);
+  color: var(--blue);
 }
 
 .nav-links {
@@ -110,29 +105,27 @@ p {
 }
 
 .nav-links a {
-  color: var(--white);
+  color: var(--navy);
   font-size: 0.9rem;
   font-weight: 600;
 }
 
 .nav-links a:hover {
-  color: var(--gold);
+  color: var(--blue);
 }
 
 .menu-toggle {
   display: none;
-  background: transparent;
+  background: var(--light);
   border: 1px solid var(--border);
-  color: var(--gold);
+  color: var(--navy);
   padding: 8px 12px;
   font-size: 22px;
   border-radius: 8px;
   cursor: pointer;
 }
 
-/* =====================================
-   HERO SECTION
-===================================== */
+/* HERO */
 
 .hero {
   max-width: 1200px;
@@ -143,6 +136,7 @@ p {
   justify-content: space-between;
   align-items: center;
   gap: 60px;
+  background: var(--bg);
 }
 
 .hero-content {
@@ -153,62 +147,51 @@ p {
   font-size: clamp(2.8rem, 6vw, 4.7rem);
   font-weight: 800;
   margin-bottom: 18px;
+  color: var(--navy);
 }
 
 .hero-content h1 span {
-  color: var(--gold);
+  color: var(--blue);
 }
 
 .hero-content h2 {
   font-size: 1.35rem;
-  color: var(--gold-light);
+  color: var(--blue);
   margin-bottom: 22px;
 }
 
 .hero-content > p:not(.eyebrow) {
   max-width: 600px;
-  font-size: 1rem;
   margin-bottom: 30px;
 }
 
-/* =====================================
-   PROFILE PHOTO - PERFECT CIRCLE
-===================================== */
+/* PROFILE PHOTO */
 
 .hero-image {
   width: 340px;
   height: 340px;
   flex: 0 0 340px;
-
   display: flex;
   justify-content: center;
   align-items: center;
-
   border-radius: 50%;
   overflow: hidden;
-
-  border: 5px solid var(--gold);
-
-  box-shadow:
-    0 0 25px rgba(217, 173, 85, 0.2),
-    0 0 55px rgba(217, 173, 85, 0.12);
+  border: 5px solid var(--blue);
+  box-shadow: 0 12px 35px rgba(37,99,235,0.18);
+  background: var(--light);
 }
 
 .hero-image img {
   width: 100%;
   height: 100%;
-
+  display: block;
   object-fit: cover;
   object-position: center 25%;
-
-  display: block;
-  border: none;
   border-radius: 50%;
+  border: none;
 }
 
-/* =====================================
-   BUTTONS
-===================================== */
+/* BUTTONS */
 
 .hero-buttons {
   display: flex;
@@ -221,48 +204,47 @@ p {
   padding: 13px 25px;
   border-radius: 8px;
   font-weight: 700;
-  transition: 0.3s ease;
+  cursor: pointer;
+  transition: 0.3s;
 }
 
 .primary-btn {
-  background: var(--gold);
-  color: #101522;
-  border: 1px solid var(--gold);
+  background: var(--blue);
+  color: white;
+  border: 1px solid var(--blue);
 }
 
 .primary-btn:hover {
-  background: var(--gold-light);
-  color: #101522;
+  background: var(--navy);
+  color: white;
   transform: translateY(-3px);
 }
 
 .secondary-btn {
-  border: 1px solid var(--gold);
-  color: var(--gold);
+  background: white;
+  color: var(--blue);
+  border: 1px solid var(--blue);
 }
 
 .secondary-btn:hover {
-  background: var(--gold);
-  color: #101522;
+  background: var(--blue);
+  color: white;
 }
 
-/* =====================================
-   SECTIONS
-===================================== */
+/* SECTIONS */
 
 .section {
   max-width: 1200px;
   margin: auto;
   padding: 85px 25px;
-}
-
-.section:nth-of-type(even) {
-  background: transparent;
+  background: var(--bg) !important;
 }
 
 .section h2 {
-  position: relative;
   display: inline-block;
+  position: relative;
+  margin-bottom: 30px;
+  color: var(--navy);
 }
 
 .section h2::after {
@@ -272,48 +254,39 @@ p {
   bottom: -12px;
   width: 65px;
   height: 3px;
-  background: var(--gold);
+  background: var(--blue);
 }
 
-/* =====================================
-   CARDS
-===================================== */
+/* CARDS */
 
 .card {
-  background: linear-gradient(
-    145deg,
-    #14213a,
-    #0e1729
-  );
-
+  background: var(--light) !important;
   border: 1px solid var(--border);
   border-radius: 16px;
   padding: 30px;
   margin-top: 25px;
-
-  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
-
-  transition: 0.3s ease;
+  box-shadow: 0 8px 25px rgba(20,43,74,0.06);
+  transition: 0.3s;
 }
 
 .card:hover {
   transform: translateY(-5px);
-  border-color: var(--gold);
+  border-color: var(--blue);
+  box-shadow: 0 12px 30px rgba(37,99,235,0.10);
 }
 
 .card h3 {
-  color: var(--gold-light);
+  color: var(--navy);
   margin-bottom: 12px;
   font-size: 1.2rem;
 }
 
 .card p {
+  color: var(--text);
   margin-bottom: 12px;
 }
 
-/* =====================================
-   SKILLS
-===================================== */
+/* SKILLS */
 
 .skills-grid {
   display: grid;
@@ -325,9 +298,7 @@ p {
   margin-top: 10px;
 }
 
-/* =====================================
-   PROJECTS
-===================================== */
+/* PROJECTS */
 
 .projects-grid {
   display: grid;
@@ -344,19 +315,14 @@ p {
   display: inline-block;
   margin-top: 12px;
   padding: 6px 13px;
-
-  background: rgba(217, 173, 85, 0.12);
-  color: var(--gold-light);
-
-  border: 1px solid var(--border);
+  background: #DCE9FF;
+  color: var(--blue);
+  border: 1px solid #BBD2FF;
   border-radius: 20px;
-
   font-size: 0.8rem;
 }
 
-/* =====================================
-   CONTACT
-===================================== */
+/* CONTACT */
 
 .contact-card p {
   padding: 12px 0;
@@ -368,25 +334,23 @@ p {
 }
 
 .contact-card strong {
-  color: var(--gold);
+  color: var(--navy);
   display: inline-block;
   min-width: 90px;
 }
 
 .contact-card a {
-  color: var(--gold-light);
+  color: var(--blue);
   font-weight: 600;
   overflow-wrap: anywhere;
 }
 
 .contact-card a:hover {
-  color: white;
+  color: var(--navy);
   text-decoration: underline;
 }
 
-/* =====================================
-   CV
-===================================== */
+/* CV */
 
 #cv .card {
   max-width: 750px;
@@ -398,65 +362,51 @@ p {
   font-size: 0.9rem;
 }
 
-/* =====================================
-   FOOTER
-===================================== */
+/* FOOTER */
 
 .footer {
   text-align: center;
   padding: 35px 20px;
-
-  background: #050a13;
-  border-top: 1px solid var(--border);
+  background: var(--navy);
 }
 
 .footer p {
   margin: 5px 0;
   font-size: 0.9rem;
+  color: #DCE5F0;
 }
 
 .footer p:first-child {
-  color: var(--gold-light);
+  color: white;
 }
 
-/* =====================================
-   BACK TO TOP
-===================================== */
+/* BACK TO TOP */
 
 #backToTop {
   position: fixed;
   bottom: 25px;
   right: 25px;
-
   width: 45px;
   height: 45px;
-
   border: none;
   border-radius: 50%;
-
-  background: var(--gold);
-  color: #101522;
-
+  background: var(--blue);
+  color: white;
   font-size: 24px;
   font-weight: bold;
-
   cursor: pointer;
   z-index: 999;
-
-  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 5px 20px rgba(37,99,235,0.2);
 }
 
 #backToTop:hover {
-  background: var(--gold-light);
+  background: var(--navy);
   transform: translateY(-4px);
 }
 
-/* =====================================
-   TABLET RESPONSIVE
-===================================== */
+/* TABLET */
 
 @media (max-width: 900px) {
-
   .hero {
     gap: 30px;
   }
@@ -476,12 +426,9 @@ p {
   }
 }
 
-/* =====================================
-   MOBILE RESPONSIVE
-===================================== */
+/* MOBILE */
 
 @media (max-width: 768px) {
-
   .navbar {
     padding: 15px 20px;
   }
@@ -492,19 +439,15 @@ p {
 
   .nav-links {
     display: none;
-
     position: absolute;
     top: 100%;
     left: 0;
-
     width: 100%;
     padding: 20px;
-
     flex-direction: column;
     align-items: flex-start;
     gap: 18px;
-
-    background: #101a2d;
+    background: white;
     border-bottom: 1px solid var(--border);
   }
 
@@ -515,7 +458,6 @@ p {
   .hero {
     min-height: auto;
     padding: 65px 22px;
-
     flex-direction: column-reverse;
     text-align: center;
   }
@@ -557,12 +499,9 @@ p {
   }
 }
 
-/* =====================================
-   SMALL MOBILE
-===================================== */
+/* SMALL MOBILE */
 
 @media (max-width: 400px) {
-
   .hero-content h1 {
     font-size: 2.2rem;
   }
@@ -578,14 +517,18 @@ p {
   }
 }
 
-/* =====================================
-   PRINT
-===================================== */
+/* PRINT */
 
 @media print {
-
-  body {
+  body,
+  main,
+  section,
+  .card {
     background: white !important;
+    color: black !important;
+  }
+
+  h1, h2, h3, p {
     color: black !important;
   }
 
@@ -596,18 +539,9 @@ p {
     display: none !important;
   }
 
-  h1, h2, h3, p {
-    color: black !important;
-  }
-
   .card {
-    background: white !important;
-    border: 1px solid #ccc;
     box-shadow: none;
-  }
-
-  .section {
-    padding: 20px;
+    border: 1px solid #ccc;
   }
 }
 ```
