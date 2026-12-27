@@ -4,16 +4,187 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Official portfolio of Md Jisanur Rahman, Computer Science student at BUBT.">
-  <title>Md Jisanur Rahman | Portfolio</title>
+
+  <meta name="description" content="Md Jisanur Rahman - Computer Science Student and Future Tech Professional">
+
+  <title>Md Jisanur Rahman | Professional Portfolio</title>
+
   <link rel="stylesheet" href="style.css">
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+
+    body {
+      margin: 0;
+    }
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 7%;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+      list-style: none;
+      align-items: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .menu-toggle {
+      display: none;
+      cursor: pointer;
+      font-size: 25px;
+      background: transparent;
+      border: none;
+      color: inherit;
+    }
+
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 40px;
+      padding: 90px 7%;
+    }
+
+    .hero-content {
+      flex: 1;
+    }
+
+    .hero-image img {
+      width: 280px;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+
+    .section {
+      padding: 70px 7%;
+    }
+
+    .skills-grid,
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      padding: 25px;
+      margin-bottom: 20px;
+    }
+
+    .contact-card a {
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .contact-card p {
+      margin: 20px 0;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 25px;
+    }
+
+    #backToTop {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      display: none;
+      cursor: pointer;
+      z-index: 999;
+    }
+
+    @media (max-width: 768px) {
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        padding: 25px;
+        background: #101827;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+      }
+
+      .hero-image img {
+        width: 200px;
+        height: 200px;
+      }
+    }
+
+    @media print {
+      .header,
+      .hero-buttons,
+      #backToTop,
+      .footer button {
+        display: none !important;
+      }
+
+      body {
+        background: white !important;
+        color: black !important;
+      }
+
+      .card {
+        break-inside: avoid;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
+  <!-- NAVIGATION -->
   <header class="header">
     <nav class="navbar">
+
       <a href="#home" class="logo">JISAN<span>.</span></a>
+
+      <button class="menu-toggle" id="menuToggle"
+              aria-label="Toggle navigation"
+              aria-expanded="false">
+        ☰
+      </button>
 
       <ul class="nav-links" id="navLinks">
         <li><a href="#home">Home</a></li>
@@ -21,12 +192,10 @@
         <li><a href="#education">Education</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#cv">CV</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
 
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
-        ☰
-      </button>
     </nav>
   </header>
 
@@ -34,7 +203,9 @@
 
     <!-- HOME -->
     <section class="hero" id="home">
+
       <div class="hero-content">
+
         <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
 
         <h1>Md Jisanur <span>Rahman</span></h1>
@@ -51,18 +222,20 @@
           <a href="#projects" class="btn primary-btn">Explore Projects</a>
           <a href="#contact" class="btn secondary-btn">Contact Me</a>
         </div>
+
       </div>
 
       <div class="hero-image">
         <img
           src="assets/file_00000000d6e08211b72cc2b5b418b676.png"
-          alt="Md Jisanur Rahman"
-        >
+          alt="Md Jisanur Rahman">
       </div>
+
     </section>
 
     <!-- ABOUT -->
     <section id="about" class="section">
+
       <p class="eyebrow">WHO I AM</p>
       <h2>About Me</h2>
 
@@ -75,14 +248,20 @@
 
         <p>
           I am interested in programming, web development, software
-          engineering and modern technologies. My goal is to improve
-          my technical knowledge and build useful real-world projects.
+          engineering and modern technologies.
+        </p>
+
+        <p>
+          My goal is to develop my technical knowledge and build
+          useful real-world software projects.
         </p>
       </div>
+
     </section>
 
     <!-- EDUCATION -->
     <section id="education" class="section">
+
       <p class="eyebrow">MY ACADEMIC BACKGROUND</p>
       <h2>Education</h2>
 
@@ -92,14 +271,17 @@
         <p>Department: Computer Science and Engineering</p>
         <p>Status: Currently Studying</p>
       </div>
+
     </section>
 
     <!-- SKILLS -->
     <section id="skills" class="section">
+
       <p class="eyebrow">WHAT I AM LEARNING</p>
       <h2>Technical Skills</h2>
 
       <div class="skills-grid">
+
         <div class="card skill-card">
           <h3>Programming</h3>
           <p>C, C++</p>
@@ -116,14 +298,17 @@
         </div>
 
         <div class="card skill-card">
-          <h3>Tools</h3>
+          <h3>Development Tools</h3>
           <p>Git, GitHub, VS Code</p>
         </div>
+
       </div>
+
     </section>
 
     <!-- PROJECTS -->
     <section id="projects" class="section">
+
       <p class="eyebrow">MY WORK</p>
       <h2>Featured Projects</h2>
 
@@ -157,27 +342,39 @@
         </div>
 
       </div>
+
     </section>
 
     <!-- CV -->
     <section id="cv" class="section">
+
       <p class="eyebrow">MY RESUME</p>
       <h2>Curriculum Vitae</h2>
 
       <div class="card">
+
         <h3>Md Jisanur Rahman</h3>
+
         <p>Computer Science Student | Future Tech Professional</p>
+
         <p>BUBT — Department of Computer Science and Engineering</p>
-        <p>Email: jisankhan3057@gmail.com</p>
+
+        <p>
+          Email:
+          jisankhan3057@gmail.com
+        </p>
 
         <button class="btn primary-btn" onclick="window.print()">
           Download / Save CV as PDF
         </button>
+
       </div>
+
     </section>
 
     <!-- CONTACT -->
     <section id="contact" class="section">
+
       <p class="eyebrow">LET'S CONNECT</p>
       <h2>Contact Me</h2>
 
@@ -194,8 +391,10 @@
 
         <p>
           <strong>Email:</strong>
-          <a href="mailto:jisankhan3057@gmail.com">
-            jisankhan3057@gmail.com ↗
+          <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jisankhan3057@gmail.com"
+             target="_blank"
+             rel="noopener noreferrer">
+            Send Me an Email ↗
           </a>
         </p>
 
@@ -209,18 +408,71 @@
         </p>
 
       </div>
+
     </section>
 
   </main>
 
+  <!-- FOOTER -->
   <footer class="footer">
-    <p>© <span id="year"></span> Md Jisanur Rahman. All Rights Reserved.</p>
+
+    <p>
+      © <span id="year"></span> Md Jisanur Rahman.
+      All Rights Reserved.
+    </p>
+
     <p>Designed with passion for technology.</p>
+
   </footer>
 
-  <button id="backToTop" title="Back to top">↑</button>
+  <button id="backToTop" title="Back to top" aria-label="Back to top">
+    ↑
+  </button>
 
-  <script src="script.js"></script>
+  <!-- JAVASCRIPT -->
+  <script>
+    // Automatic copyright year
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+
+    // Mobile navigation
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", function () {
+      navLinks.classList.toggle("active");
+
+      const isOpen = navLinks.classList.contains("active");
+
+      menuToggle.setAttribute("aria-expanded", isOpen);
+      menuToggle.textContent = isOpen ? "✕" : "☰";
+    });
+
+    // Close menu after clicking a navigation link
+    document.querySelectorAll("#navLinks a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        navLinks.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+      });
+    });
+
+    // Back to top
+    const backToTop = document.getElementById("backToTop");
+
+    window.addEventListener("scroll", function () {
+      backToTop.style.display =
+        window.scrollY > 300 ? "block" : "none";
+    });
+
+    backToTop.addEventListener("click", function () {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    });
+  </script>
+
 </body>
 </html>
 ```
