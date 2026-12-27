@@ -1,143 +1,226 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of Md Jisanur Rahman, Computer Science Student.">
-  <title>Md Jisanur Rahman | Professional Portfolio</title>
+  <meta name="description" content="Official portfolio of Md Jisanur Rahman, Computer Science student at BUBT.">
+  <title>Md Jisanur Rahman | Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<header class="header">
-  <a class="logo" href="#home">Jisan<span>.</span></a>
-  <nav>
-    <a href="#about">About</a>
-    <a href="#education">Education</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#cv">CV</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
+  <header class="header">
+    <nav class="navbar">
+      <a href="#home" class="logo">JISAN<span>.</span></a>
 
-<main>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
 
-<section class="hero" id="home">
-  <div>
-    <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
-    <h1>Md Jisanur Rahman</h1>
-    <h2>Computer Science Student | Future Tech Professional</h2>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        ☰
+      </button>
+    </nav>
+  </header>
 
-    <p class="intro">
-      I am a Computer Science and Engineering student interested
-      in software development, technology and building useful
-      digital solutions.
-    </p>
+  <main>
 
-    <a class="button" href="#projects">Explore My Work</a>
-  </div>
+    <!-- HOME -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
 
-  <div class="photo">
-    <img
-      src="assets/file_00000000d6e08211b72cc2b5b418b676.png"
-      alt="Md Jisanur Rahman Profile Photo">
-  </div>
-</section>
+        <h1>Md Jisanur <span>Rahman</span></h1>
 
-<section id="about">
-  <p class="eyebrow">GET TO KNOW ME</p>
-  <h2>About Me</h2>
-  <p>
-    I am pursuing a BSc in Computer Science and Engineering at
-    Bangladesh University of Business and Technology (BUBT).
-    I enjoy learning programming, exploring new technologies
-    and developing practical projects.
-  </p>
-</section>
+        <h2>Computer Science Student | Future Tech Professional</h2>
 
-<section id="education">
-  <p class="eyebrow">MY ACADEMIC JOURNEY</p>
-  <h2>Education</h2>
+        <p>
+          I am a Computer Science and Engineering student passionate
+          about technology, programming, software development and
+          continuous learning.
+        </p>
 
-  <div class="card">
-    <h3>BSc in Computer Science & Engineering</h3>
-    <p>Bangladesh University of Business and Technology (BUBT)</p>
-    <p class="muted">Add your current semester and expected graduation year.</p>
-  </div>
-</section>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn primary-btn">Explore Projects</a>
+          <a href="#contact" class="btn secondary-btn">Contact Me</a>
+        </div>
+      </div>
 
-<section id="skills">
-  <p class="eyebrow">WHAT I AM LEARNING</p>
-  <h2>Skills</h2>
+      <div class="hero-image">
+        <img
+          src="assets/file_00000000d6e08211b72cc2b5b418b676.png"
+          alt="Md Jisanur Rahman"
+        >
+      </div>
+    </section>
 
-  <div class="chips">
-    <span>C</span>
-    <span>C++</span>
-    <span>HTML</span>
-    <span>CSS</span>
-    <span>JavaScript</span>
-    <span>PHP</span>
-    <span>MySQL</span>
-    <span>Problem Solving</span>
-  </div>
-</section>
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <p class="eyebrow">WHO I AM</p>
+      <h2>About Me</h2>
 
-<section id="projects">
-  <p class="eyebrow">SELECTED WORK</p>
-  <h2>Projects</h2>
+      <div class="card">
+        <p>
+          Hello! I am Md Jisanur Rahman, a Computer Science and
+          Engineering student at Bangladesh University of Business
+          and Technology (BUBT).
+        </p>
 
-  <div class="cards">
-    <article class="card">
-      <h3>Connect X</h3>
-      <p>C++ academic project. Add its features and your contribution.</p>
-    </article>
+        <p>
+          I am interested in programming, web development, software
+          engineering and modern technologies. My goal is to improve
+          my technical knowledge and build useful real-world projects.
+        </p>
+      </div>
+    </section>
 
-    <article class="card">
-      <h3>BUBT CSE Portal</h3>
-      <p>PHP/MySQL academic portal concept for notices, assignments and class notes.</p>
-    </article>
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <p class="eyebrow">MY ACADEMIC BACKGROUND</p>
+      <h2>Education</h2>
 
-    <article class="card">
-      <h3>NEXORA TECH</h3>
-      <p>Electronics e-commerce frontend concept with a modern interface.</p>
-    </article>
-  </div>
-</section>
+      <div class="card">
+        <h3>Bachelor of Science in Computer Science and Engineering</h3>
+        <p>Bangladesh University of Business and Technology (BUBT)</p>
+        <p>Department: Computer Science and Engineering</p>
+        <p>Status: Currently Studying</p>
+      </div>
+    </section>
 
-<section id="cv">
-  <p class="eyebrow">MY RESUME</p>
-  <h2>Curriculum Vitae</h2>
-  <p>
-    You can print this page or save it as a PDF.
-    Add your verified contact and academic information before sharing.
-  </p>
-  <button class="button" onclick="window.print()">Print / Save as PDF</button>
-</section>
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <p class="eyebrow">WHAT I AM LEARNING</p>
+      <h2>Technical Skills</h2>
 
-<section id="contact">
-  <p class="eyebrow">LET'S CONNECT</p>
-  <h2>Contact</h2>
+      <div class="skills-grid">
+        <div class="card skill-card">
+          <h3>Programming</h3>
+          <p>C, C++</p>
+        </div>
 
-  <p>GitHub:
-    <a href="https://github.com/mdjisanurrahman">
-      github.com/mdjisanurrahman
-    </a>
-  </p>
+        <div class="card skill-card">
+          <h3>Web Development</h3>
+          <p>HTML, CSS, JavaScript</p>
+        </div>
 
-  <p>Email: jisankhan3057@gmail.com</p>
-  <p>LinkedIn: https://www.linkedin.com/in/akash-jisan-47a576252?utm_source=share_via&utm_content=profile&utm_medium=member_android</p>
-</section>
+        <div class="card skill-card">
+          <h3>Database</h3>
+          <p>MySQL</p>
+        </div>
 
-</main>
+        <div class="card skill-card">
+          <h3>Tools</h3>
+          <p>Git, GitHub, VS Code</p>
+        </div>
+      </div>
+    </section>
 
-<footer>
-  © <span id="year"></span> Md Jisanur Rahman. All rights reserved.
-</footer>
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <p class="eyebrow">MY WORK</p>
+      <h2>Featured Projects</h2>
 
-<script src="script.js"></script>
+      <div class="projects-grid">
 
+        <div class="card project-card">
+          <h3>Connect X</h3>
+          <p>
+            An academic C++ project focused on programming concepts
+            and problem-solving.
+          </p>
+          <span class="project-tag">C++</span>
+        </div>
+
+        <div class="card project-card">
+          <h3>BUBT CSE Portal</h3>
+          <p>
+            An academic portal concept for managing notices,
+            assignments and class notes.
+          </p>
+          <span class="project-tag">PHP · MySQL</span>
+        </div>
+
+        <div class="card project-card">
+          <h3>NEXORA TECH</h3>
+          <p>
+            A modern electronics e-commerce frontend concept
+            with a premium user interface.
+          </p>
+          <span class="project-tag">HTML · CSS · JavaScript</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CV -->
+    <section id="cv" class="section">
+      <p class="eyebrow">MY RESUME</p>
+      <h2>Curriculum Vitae</h2>
+
+      <div class="card">
+        <h3>Md Jisanur Rahman</h3>
+        <p>Computer Science Student | Future Tech Professional</p>
+        <p>BUBT — Department of Computer Science and Engineering</p>
+        <p>Email: jisankhan3057@gmail.com</p>
+
+        <button class="btn primary-btn" onclick="window.print()">
+          Download / Save CV as PDF
+        </button>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <p class="eyebrow">LET'S CONNECT</p>
+      <h2>Contact Me</h2>
+
+      <div class="card contact-card">
+
+        <p>
+          <strong>GitHub:</strong>
+          <a href="https://github.com/mdjisanurrahman"
+             target="_blank"
+             rel="noopener noreferrer">
+            Visit My GitHub Profile ↗
+          </a>
+        </p>
+
+        <p>
+          <strong>Email:</strong>
+          <a href="mailto:jisankhan3057@gmail.com">
+            jisankhan3057@gmail.com ↗
+          </a>
+        </p>
+
+        <p>
+          <strong>LinkedIn:</strong>
+          <a href="https://www.linkedin.com/in/akash-jisan-47a576252/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Visit My LinkedIn Profile ↗
+          </a>
+        </p>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Md Jisanur Rahman. All Rights Reserved.</p>
+    <p>Designed with passion for technology.</p>
+  </footer>
+
+  <button id="backToTop" title="Back to top">↑</button>
+
+  <script src="script.js"></script>
 </body>
 </html>
+```
